@@ -45,5 +45,5 @@ Algengustu dæmi um þetta er þegar skrifa skal svar modulus eitthvað gildi, �
 ```
 
 Hér geta verið margar skrár, en þær sem eru notaðar fyrir verkefnalýsinguna sjálfa eru allar á forminu `problem.<lang>.tex`.
-Tungumálið er skráð samkvæmt tveggja stafa kóða eða ISO 639-1.
+Tungumálið er skráð samkvæmt tveggja stafa kóða eða [ISO 639-1](https://en.wikipedia.org/wiki/ISO_639-1).
 Við krefjumst þess að verkefnin í Forritunarkeppni Framhaldsskólanna séu með íslenska lýsingu og enska þýðingu á lýsingunni.

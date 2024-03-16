@@ -11,11 +11,17 @@ Hér kemur almenn lýsing.
 Hún er oftast nokkrar efnisgreinar.
 
 \section*{Inntak}
-Hér er lýst hvernig á að les inn inntakið. Forminu skal lýsa þannig það sé ótvírætt.
+Hér er lýst hvernig á að lesa inntakið inn í forritið.
+Forminu á inntakinu skal almennt séð lýsa þannig það sé ótvírætt og óþarfi á sýnidæmum.
+Í örfáum tilvikum er inntaksformið það flókið að lýsingin þarf ekki að vera fullkomin,
+en þá má vísa í sýnidæmi fyrir frekari útskýringar.
 Til dæmis: Inntak er ein lína með einni heiltölu $n$.
 
 \section*{Úttak}
-Hér er lýst hvernig á að skrifa út úttakið. Forminu skal lýsa þannig það sé ótvírætt.
+Hér er lýst hvernig á að skrifa út úttakið.
+Forminu á úttakinu skal almennt séð lýsa þannig það sé ótvírætt og óþarfi á sýnidæmum.
+Í örfáum tilvikum er úttaksformið það flókið að lýsingin þarf ekki að vera fullkomin,
+en þá má vísa í sýnidæmi fyrir frekari útskýringar.
 Til dæmis: Úttak er ein lína með einni heiltölu $m$, þar sem $m$ uppfyllir $n + m = 0$.
 
 \section*{Stigagjöf}
@@ -31,6 +37,6 @@ Hópur & Stig & Takmarkanir \\ \hline
 \end{tabular}
 ```
 
-Hér geta verið margar skrár en þær sem eru notaðar fyrir verkefnið eru allar á forminu `problem.<lang>.tex`.
+Hér geta verið margar skrár, en þær sem eru notaðar fyrir verkefnalýsinguna sjálfa eru allar á forminu `problem.<lang>.tex`.
 Tungumálið er skráð samkvæmt tveggja stafa kóða eða ISO 639-1.
-Við krefjumst þess að verkefnið sé með íslenska lýsingu og helst enska þýðingu líka.
+Við krefjumst þess að verkefnin í Forritunarkeppni Framhaldsskólanna séu með íslenska lýsingu og enska þýðingu á lýsingunni.

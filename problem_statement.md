@@ -35,6 +35,13 @@ Hópur & Stig & Takmarkanir \\ \hline
 2     & 30   & $0 \leq  n \leq 10**9$ \\ \hline
 3     & 30   & $-10**9 \leq n \leq 10**9 \\ \hline
 \end{tabular}
+
+\section*{Útskýringar á sýnidæmum}
+Þessum hluta er mjög oft sleppt.
+Ef erfitt getur verið að túlka sýnidæmin þá bætum við stundum við efnisgreinum sem útskýra hvert og eitt þeirra.
+Þetta getur verið mjög nytsamlegt þegar það er óljóst af hverju úttakið er það sem það er.
+Algengustu dæmi um þetta er þegar skrifa skal svar modulus eitthvað gildi, þá sérstaklega ef það er almennt brot nema skrifað með modular inverse í stað deilingu.
+Önnur algeng dæmi eru þegar sýnidæmin eru stór, meira en 5 línur í inntaki og/eða úttaki um það bil.
 ```
 
 Hér geta verið margar skrár, en þær sem eru notaðar fyrir verkefnalýsinguna sjálfa eru allar á forminu `problem.<lang>.tex`.

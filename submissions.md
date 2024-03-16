@@ -22,7 +22,8 @@ Hér skal vera minnst ein lausn.
 #### `time_limit_exceeded`
 
 Hér fara allar lausnir sem fá niðurstöðuna Time Limit Exceeded (TLE) og því einnig 0 stig.
-Hér skal vera minnst ein lausn nema þegar verkefnið snýst að engu leiti um tímaflækjustig.
+Hér skal vera minnst ein lausn nema þegar verkefnið snýst að engu leiti um tímaflækjustig
+eða hægar lausnir eru til staðar í partially_accepted.
 
 #### `run_time_error`
 

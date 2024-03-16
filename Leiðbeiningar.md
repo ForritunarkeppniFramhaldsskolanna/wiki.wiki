@@ -28,4 +28,4 @@
 - Þegar bætt er við lausn má það vera röng lausn, hlutlausn eða full lausn. Reynið að hafa forritunarmálin fjölbreytt þar sem þið getið. Mikilvægast er að staðfesta að Python og Java virki, en önnur algeng mál sem keppendur nota eru C++, C#, C, Rust og JavaScript.
 - Hlutyfirferð er betri en engin yfirferð. Láta vita hvað var farið yfir / ekki farið yfir í kommenti.
 - Yfirferðarmanneskja samþykkir svo pull requestið þegar hún er sátt.
-- Þegar pull request er samþykkt skal bíða með merge, yfirdómari (admin) sér um að klára merge.
+- Þegar pull request er samþykkt skal bíða eftir að yfirdómari (admin) klárar merge.

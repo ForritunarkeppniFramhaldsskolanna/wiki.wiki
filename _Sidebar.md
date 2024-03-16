@@ -1,4 +1,4 @@
-## Almennar leiðbeiningar
+## [Almennar leiðbeiningar](https://github.com/ForritunarkeppniFramhaldsskolanna/wiki/wiki/Lei%C3%B0beiningar)
 
 ## [Uppsetning Verkefna](https://github.com/ForritunarkeppniFramhaldsskolanna/wiki/wiki/Uppsetning-verkefna)
 - [`problem.yaml`](https://github.com/ForritunarkeppniFramhaldsskolanna/wiki/wiki/problem.yaml)

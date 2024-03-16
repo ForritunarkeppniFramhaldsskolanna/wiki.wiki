@@ -33,7 +33,7 @@ til dæmis ef dómarinn á að gera upp á milli misgóðra svara eins besta sva
 Hópur & Stig & Takmarkanir \\ \hline
 1     & 40   & $n = 0$ \\ \hline
 2     & 30   & $0 \leq  n \leq 10**9$ \\ \hline
-3     & 30   & $-10**9 \leq n \leq 10**9 \\ \hline
+3     & 30   & $-10**9 \leq n \leq 10**9$ \\ \hline
 \end{tabular}
 
 \section*{Útskýringar á sýnidæmum}

@@ -3,7 +3,7 @@ Fyrsta sem skal skoða er `problem.yaml` skráin.
 Almenna uppsettningin er 
 
 ```yaml
-author: Jón Gunnarsson, Gunna Jónsdóttir
+author: Gunna Jónsdóttir, Jón Gunnarsson
 source: Forritunarkeppni Framhaldsskólanna 2023
 rights_owner: Forritunarkeppni Framhaldsskólanna
 license: cc by-sa

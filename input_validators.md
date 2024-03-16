@@ -1,0 +1,2 @@
+Þegar búið er að skrifa lýsingu þar sem inntaksstærðir verkefnis hafa komið fram að þá er gott að skrifa forrit til að tryggja að gögnin uppfylli skilyrðin.
+Hér er annaðhvort hægt að nota `.ctd` skrár eða skrifa forrit sem les inn gögn og hættir keyrslu með exit code 42 ef allt er í góðu.

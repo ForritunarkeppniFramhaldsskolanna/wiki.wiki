@@ -10,7 +10,7 @@
 - Notast er við [problemtools](https://github.com/Kattis/problemtools) fyrir dæmagerð.
 - Til að taka að sér dæmagerð skal byrja að filtera issues með `no:assignee`, velja dæmi og assigna það á sig.
 - Þægilegt er að afrita example möppuna og vinna út frá henni.
-- Þegar kemur að útfærslu dæma skal gera sér branch. T.d. ef planið er að útfæra dæmið í issue "addition" skal gera `git switch -c issues/addition` frá main branch. Breytingum fyrir dæmið er þá pushað á þetta branch.
+- Þegar kemur að útfærslu dæma skal gera sér branch. T.d. ef planið er að útfæra dæmið í issue "addition" skal gera `git switch -c problems/addition` frá main branch. Breytingum fyrir dæmið er þá pushað á þetta branch.
 - Þegar útfærsla er tilbúin að einhverju leiti má búa til pull request.
 - Gott er að keyra check problem scriptuna áður en það er pushað og laga villur sem koma upp. `./scripts/check_problem.sh problems/<problem_name>`
   Mæli samt með að gera `cp ./scripts/pre-commit ./.git/hooks/pre-commit` til að forðast að keyra check script manually.

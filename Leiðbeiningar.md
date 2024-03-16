@@ -24,7 +24,7 @@
   - Ræða núverandi útfærslu/uppsetningu
   - Fara yfir allar skrár.
   - Bæta við accepted lausn.
-  - Bæta við hlutlausnum, þar á meðal lausnum sem sýna pitfalls, WA, TLE, etc.
+  - Bæta við hlutlausnum, þar á meðal lausnum sem sýna pitfalls, WA, TLE (fyrir pass-fail).
 - Þegar bætt er við lausn má það vera röng lausn, hlutlausn eða full lausn. Reynið að hafa forritunarmálin fjölbreytt þar sem þið getið. Mikilvægast er að staðfesta að Python og Java virki, en önnur algeng mál sem keppendur nota eru C++, C#, C, Rust og JavaScript.
 - Hlutyfirferð er betri en engin yfirferð. Láta vita hvað var farið yfir / ekki farið yfir í kommenti.
 - Yfirferðarmanneskja samþykkir svo pull requestið þegar hún er sátt.

@@ -17,7 +17,7 @@ limits:
 keywords: geometry
 ```
 
-Það eru nokkrar aðrar stillingar í boði til dæmis er hægt að bæta við `validation: custom interactive` ef dómarinn á að vera gagnvirkur gegn lausn keppandans. En förum gegnum þetta eitt atriði í einu.
+Það eru nokkrar aðrar stillingar í boði en förum gegnum þetta eitt atriði í einu.
 
 ## Name
 

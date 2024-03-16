@@ -1,0 +1,36 @@
+Hér eru verkefnalýsingar geymdar fyrir verkefnið.
+LaTeX er notað til að setja upp verkefnalýsingar og fyrstu línurnar gefa upp nafn verkefnis og mynd sem fylgir.
+Hér er dæmi sem lýsir strúktúr skránnar.
+
+```latex
+\problemname{Nafn á verkefni}
+\illustration{image_file_without_extension}{Mynd fengin af \href{https://flickr.com/blah/blah/1234}{flickr.com}}
+
+Hér kemur almenn lýsing.
+
+Hún er oftast nokkrar efnisgreinar.
+
+\section*{Inntak}
+Hér er lýst hvernig á að les inn inntakið. Forminu skal lýsa þannig það sé ótvírætt.
+Til dæmis: Inntak er ein lína með einni heiltölu $n$.
+
+\section*{Úttak}
+Hér er lýst hvernig á að skrifa út úttakið. Forminu skal lýsa þannig það sé ótvírætt.
+Til dæmis: Úttak er ein lína með einni heiltölu $m$, þar sem $m$ uppfyllir $n + m = 0$.
+
+\section*{Stigagjöf}
+Hér er venjulega bara tafla sem lýsir stigagjöfinn eftir stigahópum.
+Í örfáum verkefnum er frekar notað texta til að lýsa stigagjöfinni, 
+til dæmis ef dómarinn á að gera upp á milli misgóðra svara eins besta svar við TSP.
+\begin{tabular}{|l|l|l|}
+\hline
+Hópur & Stig & Takmarkanir \\ \hline
+1     & 40   & $n = 0$ \\ \hline
+2     & 30   & $0 \leq  n \leq 10**9$ \\ \hline
+3     & 30   & $-10**9 \leq n \leq 10**9 \\ \hline
+\end{tabular}
+```
+
+Hér geta verið margar skrár en þær sem eru notaðar fyrir verkefnið eru allar á forminu `problem.<lang>.tex`.
+Tungumálið er skráð samkvæmt tveggja stafa kóða eða ISO 639-1.
+Við krefjumst þess að verkefnið sé með íslenska lýsingu og helst enska þýðingu líka.

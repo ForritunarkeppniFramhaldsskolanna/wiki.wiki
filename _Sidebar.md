@@ -9,3 +9,7 @@
 - [`output_validators`](https://github.com/ForritunarkeppniFramhaldsskolanna/wiki/wiki/output_validators)
 - [`attachments`](https://github.com/ForritunarkeppniFramhaldsskolanna/wiki/wiki/attachments)
 - [`include`](https://github.com/ForritunarkeppniFramhaldsskolanna/wiki/wiki/include)
+
+## [Erfiðleikastaðall og kunnáttuviðmið](https://github.com/ForritunarkeppniFramhaldsskolanna/wiki/wiki/Erfiðleikaviðmið-og-kunnáttuviðmið)
+
+## [Gagnasköpun](https://github.com/ForritunarkeppniFramhaldsskolanna/wiki/wiki/Gagnasköpun)

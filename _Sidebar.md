@@ -10,6 +10,6 @@
 - [`attachments`](https://github.com/ForritunarkeppniFramhaldsskolanna/wiki/wiki/attachments)
 - [`include`](https://github.com/ForritunarkeppniFramhaldsskolanna/wiki/wiki/include)
 
-## [Erfiðleikastaðall og kunnáttuviðmið](https://github.com/ForritunarkeppniFramhaldsskolanna/wiki/wiki/Erfiðleikaviðmið-og-kunnáttuviðmið)
+## [Erfiðleikastaðall og kunnáttuviðmið](https://github.com/ForritunarkeppniFramhaldsskolanna/wiki/wiki/Erfiðleikastaðall-og-kunnáttuviðmið)
 
 ## [Gagnasköpun](https://github.com/ForritunarkeppniFramhaldsskolanna/wiki/wiki/Gagnasköpun)

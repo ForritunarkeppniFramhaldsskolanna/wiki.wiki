@@ -33,3 +33,7 @@ Verkefnin eru sett saman af nokkrum þáttum, sem koma fram hér í þægilegri 
 - [`output_validators`](https://github.com/ForritunarkeppniFramhaldsskolanna/wiki/wiki/output_validators) (valkvæmt)
 - [`attachments`](https://github.com/ForritunarkeppniFramhaldsskolanna/wiki/wiki/attachments) (valkvæmt)
 - [`include`](https://github.com/ForritunarkeppniFramhaldsskolanna/wiki/wiki/include) (valkvæmt)
+
+Þegar allt er uppsett má keyra `verifyproblem .` inní möppunni fyrir verkefnið.
+Ef það eru engar varúðir eða villur þá er einnig sniðugt að fara í grunnmöppuna á repoinu og keyra `./scripts/check_problem.sh problems/<problemid>`
+Þar eru fleiri athuganir framkvæmdar til að tryggja gæði.

@@ -14,6 +14,7 @@ Lausnarhlutfall getur annaðhvort þýtt hlutfall keppanda sem leysa verkefnið 
 - Engin endurkvæmni.
 - Bara grunntýpur (int, bool, float) og strengir. Engar gagnagrindur aðrar en strengir.
 - Fyrir strengi höldum við okkur einungis við einfaldar innbyggðar aðgerðir eins og lengd og vísa í gildi með fasta.
+- Það má krefjast vísun í strengi með fastan vísi, til dæmis fremst eða aftast.
 - Það er undantekning að dæmi sé annað en `ad-hoc`, lýsingin ætti að gefa reikniritið svona um það bil, það er engin *þraut*.
 - Það er hins vegar leyfilegt að krefjast lesskilnings á dæmalýsingu.
 - Dæmi um gömul verkefni þessum hóp eru:
@@ -28,6 +29,7 @@ Lausnarhlutfall getur annaðhvort þýtt hlutfall keppanda sem leysa verkefnið 
 - Inntaki og úttaki er ennþá haldið á einfaldasta formi.
 - Frá og með hér má krefjast einfaldrar flæðisstýringar með `if-else` skipunum.
 - Hér bætist einnig við `for`-lykkjur með fastan fjölda ítrana, sem má vissulega leysa án lykkja en nægrar þrjósku, getur verið allt að hundrað ítranir sem þarf að skrifa út handvirkt annars.
+- Hér má biðja um að vísa í strengi með ekki föstum vísi.
 - Dæmi um gömul verkefni þessum hóp eru:
 - - [Hipp Hipp](https://iceland.kattis.com/problems/hipphipp)
 - - [Veður - Vindhraði](https://open.kattis.com/problems/vedurvindhradi)

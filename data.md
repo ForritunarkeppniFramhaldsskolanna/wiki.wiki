@@ -65,20 +65,34 @@ sample 1
 # the file sample/2.in must exist for this, generates matching .ans file
 sample 2
 
-# Simple problem, only one group which is worth 100 points.
-group GA 100
+# Simple problem, two groups of inputs, in one n <= 100 and the other n <= 10000.
+# The first is worth 30 points, the other 70.
+group GA 30
+
+# We pass the constraints of the group to the input validator
+limits max_n=100
+
 # reuse sample 1
 tc 1
-# reuse sample 2
-tc 2
+
 # create 10 random testcases using the previously written python script
 for i in {1..10}; do
 # Multiple arguments here:
 # - first one is the name of the generated test case. A prefix is added so filename will be 001-GA-01.in
 # - second one is the name of the program generating the test case
-# - all arguments following are arguments passed to the program
+# - all arguments following are arguments passed to the program, here only max_n is passed as argument 1
 # - finally, testdata_tools adds a seed which is determined by hashing the name of the test case
-tc GA-$i random_generator
+tc GA-$i random_generator 100
+done;
+
+group GB 70
+limits max_n=10000
+# As the GA constraints are a subset of the GB constraints, we include that data here as well
+include_group GA
+# reuse sample 2
+tc 2
+for i in {1..05}; do
+tc GB-$i random_generator 10000
 done;
 ```
 

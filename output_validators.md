@@ -1,0 +1,2 @@
+Hægt er að búa til eigið forrit sem fer yfir úttakið.
+Ef það er ekki gert er notast við forrit sem er svipað `diff` en styður einnig að stilla nákvæmni fyrir fleytitölur, bilstafanæmni og hástafanæmni. 

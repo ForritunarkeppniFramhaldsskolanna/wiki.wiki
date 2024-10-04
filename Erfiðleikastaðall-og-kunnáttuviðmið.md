@@ -1,8 +1,14 @@
 ## Erfiðleikastig
 
-Lausnarhlutfall getur annaðhvort þýtt hlutfall keppanda sem leysa verkefnið uppá 100 stig eða áætlaður meðalstigafjöldi á fimm klukkutímum fyrir verkefnið eitt og sér.
+**Athugið: Nöfn erfiðleikastiga voru valin vegna þess að þau eru hentug og náttúruleg. Fólk getur haft mismunandi skoðanir um erfiðleika og líklegt er að framhaldsskólanemar muni vera ósammála okkur um einhverja röðun. Við erum hér að miða við hvernig við flokkum verkefni fyrir Alfa deildina, sem er hugsuð sem undanfari ólympíuleikaþátttöku. Þessi staðall er bæði skrifaður fyrir dæmahöfunda til að flokka verkefni og fyrir keppendur til að vita hverju við búumst við frá þeim í kunnáttu.**
 
-Þegar minnst er á gagnagrindur hérna er notast við nöfnin í C++ innbyggða kóðasafninu.
+*Lausnarhlutfall* getur annaðhvort þýtt hlutfall keppanda sem leysa verkefnið uppá 100 stig eða áætlaður meðalstigafjöldi á fimm klukkutímum fyrir verkefnið eitt og sér. Það er ekki mjög nákvæm vísindi heldur gróft viðmið. Hér er miðað við hlutfall keppenda í Alfa, Beta og Delta.
+
+Þegar minnst er á *gagnagrindur* hérna er notast við nöfnin í C++ innbyggða kóðasafninu.
+
+*Skilvirkni* getur vísað í að lágmarka tímaflækju, minnisflækju eða fjölda aðgerða í (oftast) gagnvirkum (e. interactive) verkefnum.
+
+Einnig má sjá upplýsingar um hvað námsefnið fyrir IOI keppnina er [hér](https://ioinformatics.org/page/syllabus/12).
 
 ### Very trivial (Mjög fáfengilegt)
 
@@ -15,7 +21,7 @@ Lausnarhlutfall getur annaðhvort þýtt hlutfall keppanda sem leysa verkefnið 
 - Bara grunntýpur (int, bool, float) og strengir. Engar gagnagrindur aðrar en strengir.
 - Fyrir strengi höldum við okkur einungis við einfaldar innbyggðar aðgerðir eins og lengd og vísa í gildi með fasta.
 - Það má krefjast vísun í strengi með fastan vísi, til dæmis fremst eða aftast.
-- Það er undantekning að dæmi sé annað en `ad-hoc`, lýsingin ætti að gefa reikniritið svona um það bil, það er engin *þraut*.
+- Það er undantekning að dæmi sé annað en `implementation`, lýsingin ætti að gefa reikniritið svona um það bil, það er **oftast** engin *þraut*.
 - Það er hins vegar leyfilegt að krefjast lesskilnings á dæmalýsingu.
 - Dæmi um gömul verkefni þessum hóp eru:
 - - [Velkomin](https://open.kattis.com/problems/velkomin)
@@ -29,6 +35,7 @@ Lausnarhlutfall getur annaðhvort þýtt hlutfall keppanda sem leysa verkefnið 
 - Inntaki og úttaki er ennþá haldið á einfaldasta formi.
 - Frá og með hér má krefjast einfaldrar flæðisstýringar með `if-else` skipunum.
 - Hér bætist einnig við `for`-lykkjur með fastan fjölda ítrana, sem má vissulega leysa án lykkja en nægrar þrjósku, getur verið allt að hundrað ítranir sem þarf að skrifa út handvirkt annars.
+- Það er undantekning að dæmi sé annað en `implementation`, lýsingin ætti að gefa reikniritið svona um það bil, það er **oftast** engin *þraut*.
 - Hér má biðja um að vísa í strengi með ekki föstum vísi.
 - Dæmi um gömul verkefni þessum hóp eru:
 - - [Hipp Hipp](https://iceland.kattis.com/problems/hipphipp)
@@ -43,7 +50,7 @@ Lausnarhlutfall getur annaðhvort þýtt hlutfall keppanda sem leysa verkefnið 
 - Ennþá engin endurkvæmni.
 - Leyfðar gagnagrindur eru nú `array` (kyrrleg fylki) og `vector` (kvikleg fylki). Strengir eru ýmist kyrrleg eða kvikleg fylki eftir forritunarmálum.
 - Leyfum aðeins flóknari innbyggðar aðgerðir og einnig að vísa inn í gagnagrind með breytu. Aðgerðir ættu að vera einfaldar samt sem áður.
-- Það er undantekning að dæmi sé annað en `ad-hoc`, lýsingin ætti að gefa reikniritið svona um það bil, það er engin *þraut*.
+- Það er undantekning að dæmi sé annað en `implementation`, lýsingin ætti að gefa reikniritið svona um það bil, það er **oftast** engin *þraut*.
 - Dæmi um gömul verkefni þessum hóp eru: 
 - - [Ullen Dullen Doff](https://open.kattis.com/problems/ullendullendoff)
 - - [Takk fyrir mig](https://iceland.kattis.com/problems/takkfyrirmig)
@@ -56,7 +63,7 @@ Lausnarhlutfall getur annaðhvort þýtt hlutfall keppanda sem leysa verkefnið 
 - Ennþá engin endurkvæmni.
 - Leyfum núna flóknari vinnslu með gagnagrindurnar úr fyrri flokk og bætum við associative array (dict).
 - Verkefnin mega núna innihalda *þraut* og vera meira en bara útfærsla en þá á útfærslan að vera einföld á móti.
-- Áhersla er enn á réttleika, en ekki tímaflækju, þó smá aðgreining er í lagi.
+- Áhersla er enn á réttleika, en ekki skilvirkni, þó smá aðgreining er í lagi.
 - Dæmi um gömul verkefni þessum hóp eru: 
 - - [ASCII Kassi](https://open.kattis.com/problems/asciikassi)
 - - [Framvindustika](https://open.kattis.com/problems/framvindustika)
@@ -67,8 +74,8 @@ Lausnarhlutfall getur annaðhvort þýtt hlutfall keppanda sem leysa verkefnið 
 - Lausnarhlutfall: `~60-75%`
 - Takmarkanir á lykkjum farnar.
 - Leyfum núna notkun á innbyggðum gagnagrindum, en notkunin ætti að vera einföld.
-- Fólk er oft gráðugt í að leysa hluti gráðugt þannig verkefni með gráðuga lausn mega vera hér ef þau eru einföld.
-- Þyngri `ad-hoc` verkefni og *þrautir* sem krefjast ekki þekkingu á almennum lausnaraðferðum eða flóknari gagnagrindum.
+- Fólk er oft gráðugt í að leysa verkefni með gráðugri aðferð, þannig verkefni með gráðuga lausn mega vera hér ef þau eru einföld.
+- Þyngri `implementation` verkefni og *þrautir* sem krefjast ekki þekkingu á almennum lausnaraðferðum eða flóknari gagnagrindum.
 - Undantekning er einföld Complete Search, til dæmis að skoða öll pör,
 - Jafnari áhersla á réttleika og tímaflækju.
 - Smá stærðfræði má koma inn hér, einfaldar talningar og slíkt.
@@ -86,7 +93,7 @@ Lausnarhlutfall getur annaðhvort þýtt hlutfall keppanda sem leysa verkefnið 
   - Binary Search
   - Greedy
   - DP (Einvítt með fastan fjölda skrefa frá hverri stöðu, t.d. prefix sum)
-- Áhersla á tímaflækju fyrir full stig
+- Áhersla á skilvirkni fyrir full stig
 - Dæmi um gömul verkefni þessum hóp eru:
 - - [Samlokur](https://open.kattis.com/problems/samlokur) (Gráðugt)
 - - [Sannvirði](https://open.kattis.com/problems/sannvirdi) (Helmingunarleit)
@@ -126,6 +133,7 @@ Lausnarhlutfall getur annaðhvort þýtt hlutfall keppanda sem leysa verkefnið 
 - Verkefni sem við búumst ekki við að neinn keppandi leysi fyrir full stig.
 - Mögulega sniðugra að senda sem *Task proposal* á NOI, BOI eða IOI, en ekkert endilega.
 - Oftast höfum við allavega eitt svona verkefnið með til þess að geta keppendur geti fiktað við það.
+- Oft verkefni þar sem stigagjöf er sett upp þannig keppendur geti hægt og rólega fengið aðeins hærri stig (1 stig aukalega í einu) með því að fikta meira og meira.
 - Dæmi um gömul verkefni þessum hóp eru:
 - - [Lykilorð](https://open.kattis.com/problems/lykilord)
 - - [Orðla](https://open.kattis.com/problems/ordla)

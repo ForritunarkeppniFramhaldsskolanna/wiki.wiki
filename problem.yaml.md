@@ -54,7 +54,7 @@ Hér er hægt að stilla ýmis limits sem við koma dæminu, sjá má allt sem k
 
 ## Keywords
 
-Leyfir admins og kennurum að fletta upp dæmum eftir lausnaraðferð eða efni. Gefið sem keywords aðskilin með kommum. Til dæmis fyrir dæmið EEEE eru keywords `bitmask, graph, reachability`.
+Leyfir admins og kennurum að fletta upp dæmum eftir lausnaraðferð eða efni. Gefið sem keywords aðskilin með bilum. Til dæmis fyrir dæmið EEEE eru keywords `bitmask graph reachability`.
 
 ## Validator_flags
 

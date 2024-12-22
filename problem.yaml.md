@@ -44,6 +44,10 @@ Höfundaréttur dæmis. Höfum ávallt `cc by-sa` í forritunarkeppni framhaldss
 
 Ákvarðar hvort dæmið sé pass/fail (getur bara fengið rétt eða rangt) eða scoring (færð stig, almennt 0 til 100). Default er `pass-fail`. Í forritunarkeppni framhaldsskólanna eru öll dæmi `scoring`, en í háskólakeppnum eru almennt öll dæmi `pass-fail`.
 
+## UUID
+
+Einstakt gildi til að einkenna verkefnið. Hægt að nota hvernig UUID sem er, til dæmis frá [þessarri vefsíðu](https://www.uuidgenerator.net/).
+
 ## Grading
 
 Hér er hægt að stilla `show_test_data_groups`, sem ákvarðar hvort notandi fái að sjá test data groups þegar hann skilar inn lausn. Í forritunarkeppni framhaldsskólanna höfum við þetta ávallt sem `true`.

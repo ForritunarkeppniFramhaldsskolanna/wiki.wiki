@@ -8,7 +8,7 @@
 
 *Skilvirkni* getur vísað í að lágmarka tímaflækju, minnisflækju eða fjölda aðgerða í (oftast) gagnvirkum (e. interactive) verkefnum.
 
-Einnig má sjá upplýsingar um hvað námsefnið fyrir IOI keppnina er [hér](https://ioinformatics.org/page/syllabus/12).
+Einnig má sjá upplýsingar um hvað námsefnið fyrir IOI keppnina er [hér](https://ioinformatics.org/page/syllabus/12) og fyrir EJOI [hér](https://2025.ejoi.org/syllabus/).
 
 ### Very trivial (Mjög fáfengilegt)
 

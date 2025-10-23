@@ -3,8 +3,8 @@ Merkingarnar eru eftifarandi:
 - D: Efni getur almennt komið fyrir í Delta, Beta og Alfa deild.
 - B: Efni getur almennt komið fyrir í Beta og Alfa deild, en ólíklega í Delta nema í þyngstu verkefnum.
 - A: Efni getur almennt komið fyrir í Alfa deild, en ólíklega í Beta og Delta nema í þyngstu verkefnum.
-- +: Efni kemur almment séð ekki fyrir nema í þungum sértækum verkefnum en getur almennt séð gagnast.
-- ?: Efni kemur almment séð ekki fyrir nema í þungum sértækum verkefnum.
+- +: Efni kemur almennt séð ekki fyrir nema í þungum sértækum verkefnum en getur almennt séð gagnast.
+- ?: Efni kemur almennt séð ekki fyrir nema í þungum sértækum verkefnum.
 - X: Efni kemur ekki fyrir.
 
 # Útreikningar

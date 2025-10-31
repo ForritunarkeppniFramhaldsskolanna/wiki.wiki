@@ -1,4 +1,4 @@
-Hér eru helstu upplýsingar sem þið þurfið að vita um tólin sem við notum til að samhæfa okkur og tryggja gæði.
+Hér eru helstu upplýsingar sem þið þurfið að vita um tólin sem við notum til að samstilla okkur um kóða venjur og tryggja gæði. Tólinn sem talað er um í þessari grein keyra sjálfkrafa í hvert skipti sem sameina á kóða í kóðasöfnum KFFÍ en það er æskilegt að keyra tólin hjá sér áður en kóði er sendur inn.
 
 # Editorconfig
 
@@ -6,12 +6,15 @@ Við styðjumst við [editorconfig](https://editorconfig.org/) til að samstilla
 krafa að vera með editorconfig sett upp þá getur það leyst óþarfa vandamál á borð við virkni dálkahnapps (tab) og
 venditákn (newline). Leiðbeiningar fyrir uppsetningu og nánari upplýsingar má finna [hér](https://editorconfig.org/).
 
-# Ruff
+# Python
+Við notum [ruff](https://docs.astral.sh/ruff/) til að vera viss um að við séum að fylgja sömu kóðavenjum þegar kemur að python kóða. Sé `ruff` keyrt á skrá sme er partur af kóðasafni fyrir keppni þá mun ruff nota stillingar úr `.ruff.toml` sem er að finna í rót kóðasafns hverrar keppni.
 
-# Shellcheck
+# LaTeX
+Uppsettning skjala í LaTeX er endalaust djúp hola og getur reynst erfit að vita hvort eigi að nota "en-dash" eða "em-dash". [chktex](https://www.nongnu.org/chktex/) hjálpar með nákvæmlega það og svo miklu meira sem kemur að uppsetningu latex skjala.
 
-# Chktex
+# C/C++
+Ekki hefur en gefist tími til að sitja upp Clang-format og Clang-tidy en þegar tími gefst þá mun það vara við helstu villum sem gerðar eru í C og C++
 
-# Clang-format
-
-# Clang-tidy
+# Shell / Bash
+[shellcheck](https://www.shellcheck.net/)
+Við treystum mikið á shell skriptur til að vera viss um að ekkert hafi gleymst eða yfirsést í gerð verkefna. Því er mikilvægt að það séu sem fæstar villur.

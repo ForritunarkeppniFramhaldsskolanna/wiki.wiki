@@ -7,7 +7,7 @@ krafa að vera með editorconfig sett upp þá getur það leyst óþarfa vandam
 venditákn (newline). Leiðbeiningar fyrir uppsetningu og nánari upplýsingar má finna [hér](https://editorconfig.org/).
 
 # Python
-Við notum [ruff](https://docs.astral.sh/ruff/) til að vera viss um að við séum að fylgja sömu kóðavenjum þegar kemur að python kóða. Sé `ruff` keyrt á skrá sme er partur af kóðasafni fyrir keppni þá mun ruff nota stillingar úr `.ruff.toml` sem er að finna í rót kóðasafns hverrar keppni.
+Við notum [ruff](https://docs.astral.sh/ruff/) til að vera viss um að við séum að fylgja sömu kóðavenjum þegar kemur að python kóða. Sé `ruff` keyrt á skrá sem er partur af kóðasafni fyrir keppni þá mun ruff nota stillingar úr `.ruff.toml` sem er að finna í rót kóðasafns hverrar keppni.
 
 # LaTeX
 Uppsettning skjala í LaTeX er endalaust djúp hola og getur reynst erfit að vita hvort eigi að nota "en-dash" eða "em-dash". [chktex](https://www.nongnu.org/chktex/) hjálpar með nákvæmlega það og svo miklu meira sem kemur að uppsetningu latex skjala.

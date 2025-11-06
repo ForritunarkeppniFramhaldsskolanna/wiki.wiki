@@ -1,8 +1,8 @@
 Ef þú hefur ekki náð í repoið þarftu að keyra eftirfarandi til að tryggja að allt virki.
 
 ```bash
-git clone git@github.com:ForritunarkeppniFramhaldsskolanna/FK2025.git
-cd FK2025
+git clone git@github.com:ForritunarkeppniFramhaldsskolanna/FK2026.git
+cd FK2026
 git submodule update --init --recursive
 ```
 
@@ -11,7 +11,7 @@ Fyrsta skrefið er að skipta yfir á `main` og búa til branch þaðan fyrir ve
 ```bash
 git switch main
 git pull
-git checkout -b issues/<problemid>
+git checkout -b problems/<problemid>
 ```
 
 Öll verkefnin eru geymd undir `problems` og má þar finna verkefni undir nafninu `example`.

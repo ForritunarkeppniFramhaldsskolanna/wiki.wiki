@@ -11,8 +11,12 @@ Fyrsta skrefið er að skipta yfir á `main` og búa til branch þaðan fyrir ve
 ```bash
 git switch main
 git pull
-git checkout -b problems/<problemid>
+git switch -c problems/<problemid>
 ```
+
+Hér er `<problemid>` að vísa í það sem þekkist sem `shortname`.
+Þetta er venjulega bara ASCII útgáfan af upprunalegum titli án bila, til dæmis `Hár þröskuldur` yrði `harthroskuldur` og `Maraþon` gæti orðið `marathon2` af því `marathon` var þegar í notkun á Kattis.
+Þetta er ekki gildi sem er notað til að einkenna verkefnið, í það er UUID notað. Þetta er til að hafa nöfn á möppum og slóðum og slíku.
 
 Öll verkefnin eru geymd undir `problems` og má þar finna verkefni undir nafninu `example`.
 Hentugt er að afrita möppuna og vinna út frá því þar sem inní henni er algengasti strúkturinn uppsettur.

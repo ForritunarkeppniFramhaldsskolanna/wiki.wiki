@@ -2,7 +2,7 @@
 - Dæmahugmyndir skulu fara undir issues. Þar skal setja allar upplýsingar.
 - Umræður eiga sér stað undir issue þá þar sem hægt er að ræða allt hvað varðar hugmyndina.
 - Fólk getur líka gefið thumbs up eða thumbs down á issue eftir því hvort þeim finnst það eiga heima í keppninni.
-- Issue fyrir dæmi skal merkja með idea og svo erfiðleikastigi. Ef erfiðleikastigið er óvíst má merkja með öllum erfiðleikastigum sem gætu átt við.
+- Issue fyrir dæmi skal merkja með Issue Type: Problem Idea og svo erfiðleikastigi. Ef erfiðleikastigið er óvíst má merkja með öllum erfiðleikastigum sem gætu átt við.
 - Planið er að staðla erfiðleikastigin þannig það verði enginn vafi.
 - Þegar það er búið að ákveða problem id skal uppfæra nafnið á issue-inu í það.
 

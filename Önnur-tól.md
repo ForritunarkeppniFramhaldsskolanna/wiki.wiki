@@ -12,6 +12,10 @@ Við notum [ruff](https://docs.astral.sh/ruff/) til að vera viss um að við s�
 # LaTeX
 Uppsettning skjala í LaTeX er endalaust djúp hola og getur reynst erfit að vita hvort eigi að nota "en-dash" eða "em-dash". [chktex](https://www.nongnu.org/chktex/) hjálpar með nákvæmlega það og svo miklu meira sem kemur að uppsetningu latex skjala.
 
+Setja má
+```% chktex n```
+fyrir ofan línu sem á að hunsa allar viðvaranir af týpu n í þeirri línu.
+
 # C/C++
 Ekki hefur en gefist tími til að sitja upp Clang-format og Clang-tidy en þegar tími gefst þá mun það vara við helstu villum sem gerðar eru í C og C++
 

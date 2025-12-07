@@ -22,3 +22,10 @@ Ekki hefur en gefist tími til að sitja upp Clang-format og Clang-tidy en þega
 # Shell / Bash
 [shellcheck](https://www.shellcheck.net/)
 Við treystum mikið á shell skriptur til að vera viss um að ekkert hafi gleymst eða yfirsést í gerð verkefna. Því er mikilvægt að það séu sem fæstar villur.
+
+# Aspell (Spellcheck)
+Við notum Aspell í GitHub Action til að fara yfir stafsetninguna á verkefnalýsingum.
+Tólið er ekki fullkomið en höndlar samsett orð á íslensku alveg ágætlega vel.
+Stundum þarf að veita undantekningar á orðum sem koma fyrir í verkefnalýsingu, til dæmis fyrir sérnafn, orð á öðru tungumáli eða bara einhversskonar bull.
+Þá skal setja það í `problems/{problem}/words_{lang}.txt` skránna undir möppu verkefnisins. Hér er `{lang}` þá ISO 639-2 kóði fyrir tungumálið, til dæmis `is` eða `en`.
+Hins vegar, ef undantekningin sem er verið að veita er raunverulega orð í málinu sem einfaldlega vantar í orðabókina, þá má bæta orðinu við í `spellcheck/words_{lang}.txt` í staðin.

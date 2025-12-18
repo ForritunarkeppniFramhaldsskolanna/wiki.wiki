@@ -102,7 +102,7 @@ Einnig má sjá upplýsingar um hvað námsefnið fyrir IOI keppnina er [hér](h
 
 ### Medium-Hard (Millierfitt)
 - Lausnarhlutfall: `~25-40%`
-- Hér mega net koma til sögunnar. BFS og DFS þá helst. Einnig einfaldari gagnagrindur eins og union find eða kvik millierfiða kvika bestun.
+- Hér mega net koma til sögunnar. BFS og DFS þá helst. Einnig einfaldari gagnagrindur eins og union find eða millierfið kvika bestun.
 - Dæmi um gömul verkefni þessum hóp eru: 
 - - [Vinir](https://iceland.kattis.com/problems/iceland.vinir) (Union find)
 - - [Stikl](https://open.kattis.com/problems/stikl) (Sparse table/Millierfið kvik bestun)
